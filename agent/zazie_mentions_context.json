@@ -3,14 +3,16 @@
   "generated": "2026-12-05",
   "title": "Zazie Productions — Complete Mentions Census & Artist Context (AI Agent Context File)",
   "description": "Every public appearance of the artist names 'Zazie Productions' and 'Zazie Kanwar-Torge' found by the Comprehensive Backlink Tracker census, plus full Zazie Productions context: identity, biography, works, recognition, external database identities, methodology, and the repo's agent working state. Generated from the repo's canonical data files; regenerate with scripts/build_agent_context_json.py after any census change.",
+  "format": "LU export — JSON with a top-level \"entries\" array (the full census) and a \"memories\" array (Zazie Productions context as discrete memory objects). A Markdown twin (zazie_mentions_context.md) carries the same context in readable form.",
   "how_to_use_this_file": {
-    "mentions": "mentions[] is the full census: one object per public exact-name appearance, ranked 1..755 (rank 1 = strongest evidence). Filter by tier (A strongest -> D quarantined), status, category, host, or target_name.",
-    "projects": "projects[] groups mentions by curated work/project (124 projects). Each carries the artist's role, a summary, an anchor URL, and its links with per-link roles.",
+    "entries": "entries[] is the full census: one object per public exact-name appearance, ranked 1..755 (rank 1 = strongest evidence). Filter by tier (A strongest -> D quarantined), status, category, host, or target_name.",
+    "memories": "memories[] holds the Zazie Productions context as discrete memory objects (identity, biography, notable works, recognition, external identities, methodology, agent working state) — load these first for who/what/where context.",
+    "projects": "projects[] groups entries by curated work/project (124 projects). Each carries the artist's role, a summary, an anchor URL, and its links with per-link roles.",
     "magazine_zine_features": "feature_directory detail for the 19 editorial features (Tier A/B), with evidence excerpts and exact phrases as they appear.",
     "compilation_appearances": "61 music-compilation appearances (listen_links) with Discogs + listen URLs.",
     "accomplishment_register_links": "2026 Accomplishment Register entries mapped to their public links.",
     "external_identities": "How the artist is recorded in IMDb, TMDB, MusicBrainz, Discogs, GitHub, Wikidata etc., including identity-split conflicts.",
-    "safety": "Tier D mentions are quarantined low-trust/spam/syndication — evidence of contamination only, never cite as coverage. Records flagged LOWTRUST/SPAM etc. in evidence_notes must not be treated as real press.",
+    "safety": "Tier D entries are quarantined low-trust/spam/syndication — evidence of contamination only, never cite as coverage. Records flagged LOWTRUST/SPAM etc. in evidence_notes must not be treated as real press.",
     "authority": "The repo data files (data/master/, registry/) are the source of truth; this file is a derived snapshot. When in doubt, data/ wins."
   },
   "zazie_productions_context": {
@@ -461,7 +463,7 @@
       "filmfreeway.com": 3
     }
   },
-  "mentions": [
+  "entries": [
     {
       "rank": 1,
       "url": "https://pulitzercenter.org/zazie-kanwar-torge-finalist-local-letters-global-change",
@@ -18629,6 +18631,415 @@
         "master_index",
         "registry/spam_scraper_syndication_lowtrust_2026-09-05/lowtrust_ledger.csv"
       ]
+    }
+  ],
+  "memories": [
+    {
+      "id": "identity",
+      "type": "identity",
+      "title": "Who is Zazie Productions",
+      "content": "Zazie Productions is the project alias of Zazie Kanwar-Torge, an Asheville, North Carolina-based experimental musician, composer, sound designer, filmmaker and radio artist. Contact: zaziediya@gmail.com. Official channels: zazieproductions.bandcamp.com, github.com/zazieproductions (Zazie Productions LLC), substack.com/@zazieproductions."
+    },
+    {
+      "id": "biography",
+      "type": "biography",
+      "title": "Biography",
+      "content": "Zazie Kanwar-Torge is an Asheville-based experimental musician, composer, sound designer, filmmaker and radio artist working under the name Zazie Productions. A 2020 Pulitzer Center 'Local Letters for Global Change' finalist (written while a student at Francine Delany New School), they later became a go-to composer for psychological horror (BillboardWire profile, 2026-06-12). Their work spans experimental music releases on Bandcamp and netlabels, a commissioned radio piece for the Black Mountain College Museum + Arts Center (BMC Radio Art, 2021), and stop-motion filmmaking — the 5-minute short PHANTOM REQUIEM (2024), written, directed, composed and produced by them, won a Jury Special Mention at Winter Screenings 2024 and toured internationally in programmes such as Films for Freedom (Film-Makers' Cooperative / Canyon Cinema, 2025)."
+    },
+    {
+      "id": "disciplines",
+      "type": "disciplines",
+      "title": "Disciplines",
+      "content": [
+        "Experimental / electronic music composition and production",
+        "Film scoring and sound design (psychological horror)",
+        "Stop-motion filmmaking (writer/director/composer/producer)",
+        "Radio art / commissioned broadcast work",
+        "Writing (Pulitzer Center finalist letter, 2020)"
+      ]
+    },
+    {
+      "id": "identity-split",
+      "type": "identity_note",
+      "title": "Identity split across databases",
+      "content": "The same body of work is recorded under two names across databases: IMDb person nm17333332 is 'Zazie Kanwar-Torge' while TMDB person 5112050, MusicBrainz artist b610b4cb-87da-44d7-a262-2bd65fb8098c and Discogs artist 11354435 are 'Zazie Productions'. MusicBrainz type is 'Person, US' with no Wikidata/ISNI/VIAF links; no Wikidata item exists for either name (checked 2026-09-05)."
+    },
+    {
+      "id": "notable-works",
+      "type": "works",
+      "title": "Notable works",
+      "content": [
+        {
+          "title": "PHANTOM REQUIEM",
+          "kind": "Stop-motion short film, 5 minutes",
+          "year": "2024",
+          "role": "Writer, director, composer and producer",
+          "recognition": "Jury Special Mention, Winter Screenings 2024; toured in Films for Freedom (Film-Makers' Cooperative / Canyon Cinema, 2025) and The Freedom to Control (Visualcontainer / Pebbles Underground)",
+          "key_urls": [
+            "https://pebblesunderground.art/video/phantom-requiem",
+            "https://www.imdb.com/title/tt19369318",
+            "https://www.themoviedb.org/movie/1328893"
+          ]
+        },
+        {
+          "title": "BMC RADIO ART — 'Cheaper Impressions'",
+          "kind": "Commissioned radio work, 30 minutes",
+          "year": "2021",
+          "role": "Commissioned radio artist, Black Mountain College Museum + Arts Center",
+          "key_urls": [
+            "https://www.blackmountaincollege.org/broadcast-bmc-radio-artist-zazie-productions"
+          ]
+        },
+        {
+          "title": "Sellotape (Super Deluxe Edition)",
+          "kind": "Music release (Bandcamp)",
+          "key_urls": [
+            "https://zazieproductions.bandcamp.com/album/sellotape-super-deluxe-edition"
+          ]
+        },
+        {
+          "title": "Anesthesia for the Signal Age",
+          "kind": "Music release (Bandcamp)",
+          "key_urls": [
+            "https://zazieproductions.bandcamp.com/album/anesthesia-for-the-signal-age"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "type": "recognition",
+      "title": "Recognition and press highlights",
+      "content": [
+        "Pulitzer Center — Finalist, Local Letters for Global Change (2020): https://pulitzercenter.org/zazie-kanwar-torge-finalist-local-letters-global-change",
+        "BillboardWire — 'How an Underground Experimental Musician Became a Go-To Composer for Psychological Horror' (2026-06-12)",
+        "Black Mountain College Museum + Arts Center — commissioned BMC Radio Artist (2021)",
+        "Winter Screenings 2024 — Jury Special Mention for PHANTOM REQUIEM",
+        "Film-Makers' Cooperative / Canyon Cinema — Films for Freedom touring programme (2025)"
+      ]
+    },
+    {
+      "id": "external-identities",
+      "type": "identities",
+      "title": "External database identities",
+      "content": [
+        {
+          "system": "IMDb",
+          "entity_name": "Zazie Kanwar-Torge",
+          "identifier": "nm17333332",
+          "url": "https://www.imdb.com/name/nm17333332",
+          "connects_to": "tt19369318; tt43438100; tt37707793; tt43746773; tt43407807; tt36984141; tt36954700; tt38637541",
+          "record_type": "person",
+          "authored_by": "IMDb (user-submitted, moderated)",
+          "status": "live",
+          "conflict_or_duplicate": "Name differs from TMDB/MusicBrainz ('Zazie Productions') - identity split across DBs",
+          "evidence_level": "destination page",
+          "notes": "8 title credits (person page already in master; titles new).",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "IMDb",
+          "entity_name": "(film) Phantom Requiem",
+          "identifier": "tt19369318",
+          "url": "https://www.imdb.com/title/tt19369318/",
+          "connects_to": "nm17333332; TMDB 1328893",
+          "record_type": "title",
+          "authored_by": "IMDb",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "destination page",
+          "notes": "",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "IMDb",
+          "entity_name": "(titles)",
+          "identifier": "tt43438100 | tt37707793 | tt43746773",
+          "url": "https://www.imdb.com/title/<id>/fullcredits",
+          "connects_to": "nm17333332",
+          "record_type": "title",
+          "authored_by": "IMDb",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "destination page",
+          "notes": "Full credits verified this pass.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "IMDb",
+          "entity_name": "(titles)",
+          "identifier": "tt43407807 | tt36984141 | tt36954700 | tt38637541",
+          "url": "https://www.imdb.com/title/<id>/",
+          "connects_to": "nm17333332",
+          "record_type": "title",
+          "authored_by": "IMDb",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "DB metadata",
+          "notes": "Listed on filmography; not individually opened.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "TMDB",
+          "entity_name": "Zazie Productions",
+          "identifier": "person 5112050",
+          "url": "https://www.themoviedb.org/person/5112050",
+          "connects_to": "movie 1328893; IMDb nm17333332",
+          "record_type": "person",
+          "authored_by": "target's own account (ZazieProductionsEnterprises)",
+          "status": "live",
+          "conflict_or_duplicate": "DUPLICATE-IDENTITY: TMDB person named 'Zazie Productions' vs IMDb person 'Zazie Kanwar-Torge' for same credits",
+          "evidence_level": "destination page",
+          "notes": "Known; conflict newly documented.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "TMDB",
+          "entity_name": "Phantom Requiem",
+          "identifier": "movie 1328893",
+          "url": "https://www.themoviedb.org/movie/1328893",
+          "connects_to": "person 5112050; IMDb tt19369318",
+          "record_type": "title",
+          "authored_by": "target's own account",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "destination page",
+          "notes": "Self-authored entry.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "MusicBrainz",
+          "entity_name": "Zazie Productions",
+          "identifier": "b610b4cb-87da-44d7-a262-2bd65fb8098c",
+          "url": "https://musicbrainz.org/artist/b610b4cb-87da-44d7-a262-2bd65fb8098c",
+          "connects_to": "Discogs 11354435; RYM; Spotify; Bandcamp; Apple",
+          "record_type": "artist (Person, US)",
+          "authored_by": "community",
+          "status": "live",
+          "conflict_or_duplicate": "Type=Person but name is the project alias; no Wikidata/ISNI/VIAF links",
+          "evidence_level": "destination page",
+          "notes": "Known. 7 VA release groups.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Discogs",
+          "entity_name": "Zazie Productions",
+          "identifier": "artist 11354435",
+          "url": "https://www.discogs.com/artist/11354435",
+          "connects_to": "64 releases; MusicBrainz",
+          "record_type": "artist",
+          "authored_by": "community",
+          "status": "live",
+          "conflict_or_duplicate": "Profile empty; data_quality 'Needs Major Changes'",
+          "evidence_level": "API JSON",
+          "notes": "Known artist; API release list read. Master lacked 6 release IDs - added this pass (see reconciliation).",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "GitHub",
+          "entity_name": "Zazie Productions (company: Zazie Productions LLC)",
+          "identifier": "user 85637520",
+          "url": "https://github.com/zazieproductions",
+          "connects_to": "linktr.ee/zazieproductions",
+          "record_type": "user",
+          "authored_by": "self",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API JSON",
+          "notes": "created 2021-06-09; 38 repos; 31 followers.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Substack",
+          "entity_name": "Zazie",
+          "identifier": "user 35672413 / @zazieproductions",
+          "url": "https://substack.com/@zazieproductions",
+          "connects_to": "lakeivan review comment",
+          "record_type": "reader profile",
+          "authored_by": "self",
+          "status": "live",
+          "conflict_or_duplicate": "",
+          "evidence_level": "destination page",
+          "notes": "No newsletter.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Wikidata",
+          "entity_name": "Zazie Productions / Zazie Kanwar-Torge",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "NONE",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API search",
+          "notes": "Searched both names (wbsearchentities + SPARQL) - none - 2026-09-05.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "VIAF",
+          "entity_name": "both names",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "INCONCLUSIVE (tool-limited)",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API returned empty shell",
+          "notes": "Do not treat as negative.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "ISNI",
+          "entity_name": "both names",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "INCONCLUSIVE (tool-limited)",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API returned empty shell",
+          "notes": "",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "LoC id.loc.gov",
+          "entity_name": "both names",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "NONE (0 hits)",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API search",
+          "notes": "",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Common Crawl index (CC-MAIN-2026-34)",
+          "entity_name": "zazieproductions.com",
+          "identifier": "-",
+          "url": "https://index.commoncrawl.org/CC-MAIN-2026-34-index?url=*.zazieproductions.com",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "NONE",
+          "conflict_or_duplicate": "",
+          "evidence_level": "index API",
+          "notes": "'No Captures found' - domain never crawled; consistent with Wayback 0 captures.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Bluesky search API",
+          "entity_name": "both names",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "ACCESS-GATED (403)",
+          "conflict_or_duplicate": "",
+          "evidence_level": "-",
+          "notes": "Login-gated lead for manual pass.",
+          "date_checked": "2026-09-05"
+        },
+        {
+          "system": "Mastodon (mastodon.social search)",
+          "entity_name": "Zazie Productions",
+          "identifier": "-",
+          "url": "-",
+          "connects_to": "-",
+          "record_type": "-",
+          "authored_by": "-",
+          "status": "NONE",
+          "conflict_or_duplicate": "",
+          "evidence_level": "API",
+          "notes": "Only known iyezine dlvr.it automated post exists (mastodon.bida.im).",
+          "date_checked": "2026-09-05"
+        }
+      ]
+    },
+    {
+      "id": "methodology",
+      "type": "methodology",
+      "title": "Census methodology",
+      "content": {
+        "what_this_is": "An exact-name census: every public appearance of 'Zazie Productions' or 'Zazie Kanwar-Torge' (exact string, in quotes) found through documented search-engine passes, registry research and user-submitted intake.",
+        "search_discipline": "Every query retains one complete exact target phrase in quotation marks. No variants, aliases, fuzzy matches.",
+        "research_baseline": "2026-09-05, extended by four user-submitted intake passes (three on 2026-09-15, one on 2026-09-24) through 2026-09-24.",
+        "evidence_rule": "A link enters the census only when the exact name is seen rendering on the page. Tier D (low-trust/spam/syndication) is quarantined: printed last, marked, never promoted without new evidence.",
+        "trust_tiers": {
+          "A": "Strongest evidence — verified exact-name appearance (#0b6e4f)",
+          "B": "Solid, well-supported (#1a73e8)",
+          "C": "Partial or thinner support (#b06000)",
+          "D": "Low-trust — quarantined rows, do not cite (#8c1d18)"
+        },
+        "honesty_note": "This inventory is limited to verified public pages found through documented exact-string searches; it does not prove that no other coverage exists."
+      }
+    },
+    {
+      "id": "agent-working-context",
+      "type": "agent_context",
+      "title": "Agent working context",
+      "content": {
+        "mission": "Exact-name census of every public appearance of Zazie Productions and Zazie Kanwar-Torge — backlinks, media features, stream credits, engine indexes, mirror syndication and archival records. Every link tier-ranked (A-D), status-checked and colour-coded.",
+        "standing_jobs": [
+          "New user-submitted links -> dated registry/user_submitted_*/ pass + curated master_index.csv row -> ingest -> project pass -> both PDFs -> bump every count.",
+          "New project to curate -> exactly one row in registry/project_sections/projects.csv -> rebuild step 2.",
+          "Link decay / re-verification -> reverify ledger in the pass dir; never edit old ledgers in place.",
+          "Anything that changes counts -> regenerate steps 1-4 and update root README + agent/AGENT_MEMORY.md in the same session.",
+          "Keep the Notion bridge in sync -> refresh the hub page's Where things stand table and Open loops list with the as-of date."
+        ],
+        "open_loops": [
+          {
+            "id": "L-001",
+            "loop": "24/7 personal-agent stack (OpenClaw deploy kit, GitHub Actions cron workers, monitoring/heartbeats)",
+            "since": "2026-09-21"
+          },
+          {
+            "id": "L-003",
+            "loop": "Adjacent leads unopened: USL24-01..03 (Castro/Pocket Casts/Overcast show pages of Black Mountain College Radio) + USL15-01..04 (Kinorium titles)",
+            "since": "2026-09-24"
+          },
+          {
+            "id": "L-004",
+            "loop": "Master Directory contents grid paints every chip one row low (toc_extra offsets in build_master_directory_pdf.py)",
+            "since": "2026-09-24"
+          },
+          {
+            "id": "L-005",
+            "loop": "Latent: harvest_csv status test 'verified' in live matches 'unverified' — 0 records affected today",
+            "since": "2026-09-24"
+          },
+          {
+            "id": "L-006",
+            "loop": "Page-map caches only re-measured when absent — delete data/master/.pdf_pagemap.json + .annex_pagemap.json before final builds",
+            "since": "2026-09-24"
+          }
+        ],
+        "pitfalls_for_agents": [
+          "Never edit the PDFs by hand — regenerate (steps 1-4 in scripts/).",
+          "Never invent links. Every URL enters through a pass ledger with evidence + access log. Tier D is quarantined.",
+          "Projects are curated, never guessed — membership must trace to one rule in projects.csv.",
+          "Counts live in three places (data files, root README, agent/AGENT_MEMORY.md) — change one, change all, same session.",
+          "Memory is never the source of truth — when agent/AGENT_MEMORY.md and data/ disagree, data/ wins.",
+          "Registry column names decide what becomes a record: harvest_csv turns every URL in URL/url/ResultURL/CanonicalURL/Link/link/listen_url/url_or_asset/ArchiveLink/discogs/DuplicateURLs/backlink columns into a census record.",
+          "Words that auto-quarantine: LOWTRUST/SEO-POISON/DOORWAY/SCRAPE-CLONE/PARASITE/PIRATE/AUTO-GENER/FABRICATED/SPAM/HIJACK/SYNDICAT in the first 200 chars of merged notes -> Tier D.",
+          "Always run inside .venv (python3 -m venv .venv && ./.venv/bin/pip install pymupdf reportlab) — the ingest hard-fails without pymupdf (L-007)."
+        ],
+        "rebuild_commands": [
+          "python3 -m venv .venv && ./.venv/bin/pip install pymupdf reportlab",
+          "./.venv/bin/python scripts/ingest_all_links.py",
+          "./.venv/bin/python scripts/build_project_sections.py --report",
+          "./.venv/bin/python scripts/build_master_directory_pdf.py",
+          "./.venv/bin/python scripts/build_research_annex_pdf.py",
+          "./.venv/bin/python scripts/build_agent_context_json.py"
+        ]
+      }
     }
   ],
   "projects": [
